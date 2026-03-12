@@ -1,0 +1,6 @@
+PyQt5>=5.15.10
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+# Optional for microphone support with speech_recognition.Microphone on Windows:
+# PyAudio>=0.2.13
+
